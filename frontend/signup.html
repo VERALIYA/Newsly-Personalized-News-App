@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Personalized News App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        <h1>Create Account</h1>
+        <p>Join Personalized News App</p>
+
+        <form id="signupForm">
+            <input type="text" id="signupName"
+                placeholder="Full Name" required>
+
+            <input type="email" id="signupEmail"
+                placeholder="Email Address" required>
+
+            <input type="password" id="signupPassword"
+                placeholder="Password (minimum 8 characters)"
+                minlength="8" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <p id="signupMessage"></p>
+
+        <p>Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+        <a href="index.html">Back to Home</a>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
